@@ -25,7 +25,7 @@ I took a raw customer file and followed a complete analyst workflow: **explore �
 Customer-Shopping-Behavior-and-Purchase-Pattern-Analysis/
 │
 ├── data/
-│   ├── customer_shopping_behavior1.csv
+│   ├── customer_shopping_behavior.csv
 │   └── Customer_Shopping_Behavior_Cleaned.csv
 │
 ├── python/
@@ -48,7 +48,7 @@ Customer-Shopping-Behavior-and-Purchase-Pattern-Analysis/
 
 ## Dataset
 - **3,900 rows**, **18 columns** (one row per customer purchase)
-- Raw file: [`data/customer_shopping_behavior1.csv`](customer_shopping_behavior1.csv) · Cleaned: CSV and Excel versions (20 columns)
+- Raw file: [`data/customer_shopping_behavior.csv`](customer_shopping_behavior.csv) · Cleaned: CSV and Excel versions (20 columns)
 - Columns: customer ID, age, gender, item purchased, category, purchase amount (USD), location, size, color, season, review rating, subscription status, shipping type, discount applied, promo code used, previous purchases, payment method, frequency of purchases
 
 ## Step 1: Explore in Excel
@@ -148,7 +148,7 @@ WHERE item_rank <= 3;
 2. Install pandas: `pip install pandas`
 3. Run `python/data_cleaning.py` on `data/customer_shopping_behavior1.csv` to create the cleaned file.
 4. Import the cleaned CSV into MySQL as a table named `customer`, then run `sql/analysis_queries.sql`.
-5. Open `powerbi/dashboard.pdf` in Power BI Desktop.
+5. Open `powerbi/Customer_Shopping_Behavior_Dashboard.pbxi` in Power BI Desktop.
 
 ## Skills Demonstrated
 Data exploration · Data cleaning · Handling missing values · Feature engineering · SQL aggregations, subqueries, CASE WHEN, CTEs, window functions · Customer segmentation · KPI design · Dashboard storytelling
