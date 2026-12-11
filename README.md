@@ -1,4 +1,4 @@
-# Customer Purchase Behavior Analysis
+# Customer Shopping Behavior Analysis
 
 > **End-to-end data analyst project: Excel → Python → SQL → Power BI**
 > Turning 3,900 raw customer records into clean data, SQL answers and an interactive dashboard.
