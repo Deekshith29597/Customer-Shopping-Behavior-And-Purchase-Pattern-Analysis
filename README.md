@@ -48,7 +48,7 @@ customer_shoppinh_behavior_analysis/
 
 ## Dataset
 - **3,900 rows**, **18 columns** (one row per customer purchase)
-- Raw file: [`data/customer_shopping_behavior.csv`](customer_shopping_behavior1.csv) · Cleaned: CSV and Excel versions (20 columns)
+- Raw file: [`data/customer_shopping_behavior1.csv`](customer_shopping_behavior1.csv) · Cleaned: CSV and Excel versions (20 columns)
 - Columns: customer ID, age, gender, item purchased, category, purchase amount (USD), location, size, color, season, review rating, subscription status, shipping type, discount applied, promo code used, previous purchases, payment method, frequency of purchases
 
 ## Step 1: Explore in Excel
