@@ -35,7 +35,7 @@ Customer-Shopping-Behavior-and-Purchase-Pattern-Analysis/
 │   └── analysis_queries.sql
 │
 ├── powerbi/
-│   ├── Customer_Shopping_Behavior.pbix
+│   ├── Customer_Shopping_Behavior_Dashboard.pbix
 │   └── dashboard.pdf
 │
 ├── report/
