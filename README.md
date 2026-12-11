@@ -77,7 +77,7 @@ df["purchase_amount_inr"] = df["purchase_amount_usd"] * 93   # 1 USD = 93 INR
 Full code: [`python/data_cleaning.py`](data_cleaning.py)
 
 ## Step 3: Analyze with SQL
-Cleaned data loaded into a MySQL table named `customer`. Full queries: [`sql/analysis_queries.sql`](sql/analysis_queries.sql)
+Cleaned data loaded into a MySQL table named `customer`. Full queries: [`sql/analysis_queries.sql`](analysis_queries.sql)
 
 | # | Business question | Answer |
 |---|---|---|
