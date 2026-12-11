@@ -74,7 +74,7 @@ df["age_group"] = pd.cut(df["age"], bins=[17, 25, 35, 45, 55, 65, 100],
                          labels=["18-25", "26-35", "36-45", "46-55", "56-65", "66+"])
 df["purchase_amount_inr"] = df["purchase_amount_usd"] * 93   # 1 USD = 93 INR
 ```
-Full code: [`python/data_cleaning.py`](python/data_cleaning.py)
+Full code: [`python/data_cleaning.py`](data_cleaning.py)
 
 ## Step 3: Analyze with SQL
 Cleaned data loaded into a MySQL table named `customer`. Full queries: [`sql/analysis_queries.sql`](sql/analysis_queries.sql)
