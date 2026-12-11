@@ -19,14 +19,14 @@ I took a raw customer file and followed a complete analyst workflow: **explore �
 
 ## Repository Structure
 ```
+
 📁 Project Structure
 
 customer_purchase_behavior_analysis/
 │
 ├── data/
 │   ├── customer_shopping_behavior1.csv
-│   ├── Customer_Shopping_Behavior_Cleaned.csv
-│   └── Customer_Shopping_Behavior_Cleaned.xlsx
+│   └──Customer_Shopping_Behavior_Cleaned.csv
 │
 ├── python/
 │   └── data_cleaning.py
@@ -35,14 +35,15 @@ customer_purchase_behavior_analysis/
 │   └── analysis_queries.sql
 │
 ├── powerbi/
-│   ├── dashboard.jpg
-│   ├── Customer_Shopping_Behavior_Dashboard.pdf
-│   └── dashboard.pbix
+│   └── dashboard.pdf
 │
 ├── report/
-│   └── Customer_Shopping_Behavior_End_to_End_Project.pdf
+│   └── report.pdf
+│
+├── LICENSE
 │
 └── README.md
+
 ```
 
 ## Dataset
