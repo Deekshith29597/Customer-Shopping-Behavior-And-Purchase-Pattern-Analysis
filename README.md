@@ -108,7 +108,7 @@ WHERE item_rank <= 3;
 ```
 
 ## Step 4: Power BI Dashboard
-![Dashboard](powerbi/dashboard.jpg)
+![Dashboard](dashboard.pdf)
 
 [View the dashboard as PDF](powerbi/Customer_Shopping_Behavior_Dashboard.pdf) · [Read the full project report (PDF)](report/Customer_Shopping_Behavior_End_to_End_Project.pdf)
 
