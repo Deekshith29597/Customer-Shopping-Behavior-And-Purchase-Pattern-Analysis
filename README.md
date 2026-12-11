@@ -146,7 +146,7 @@ WHERE item_rank <= 3;
 ## How to Reproduce
 1. Clone the repository: `git clone https://github.com/Deekshith29597/Customer-Shopping-Behavior-And-Purchase-Pattern-Analysis`
 2. Install pandas: `pip install pandas`
-3. Run `python/data_cleaning.py` on `data/customer_shopping_behavior1.csv` to create the cleaned file.
+3. Run `python/data_cleaning.py` on `data/customer_shopping_behavior.csv` to create the cleaned file.
 4. Import the cleaned CSV into MySQL as a table named `customer`, then run `sql/analysis_queries.sql`.
 5. Open `powerbi/Customer_Shopping_Behavior_Dashboard.pbix` in Power BI Desktop.
 
