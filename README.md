@@ -22,7 +22,7 @@ I took a raw customer file and followed a complete analyst workflow: **explore �
 
 📁 Project Structure
 
-customer_purchase_behavior_analysis/
+customer_shoppinh_behavior_analysis/
 │
 ├── data/
 │   ├── customer_shopping_behavior1.csv
