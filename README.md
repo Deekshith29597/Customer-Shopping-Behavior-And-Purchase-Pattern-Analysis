@@ -22,11 +22,11 @@ I took a raw customer file and followed a complete analyst workflow: **explore �
 
 📁 Project Structure
 
-customer_shoppinh_behavior_analysis/
+Customer-Shopping-Behavior-and-Purchase-Pattern-Analysis/
 │
 ├── data/
 │   ├── customer_shopping_behavior1.csv
-│   └──Customer_Shopping_Behavior_Cleaned.csv
+│   └── Customer_Shopping_Behavior_Cleaned.csv
 │
 ├── python/
 │   └── data_cleaning.py
@@ -35,6 +35,7 @@ customer_shoppinh_behavior_analysis/
 │   └── analysis_queries.sql
 │
 ├── powerbi/
+│   ├── Customer_Shopping_Behavior.pbix
 │   └── dashboard.pdf
 │
 ├── report/
@@ -43,7 +44,6 @@ customer_shoppinh_behavior_analysis/
 ├── LICENSE
 │
 └── README.md
-
 ```
 
 ## Dataset
