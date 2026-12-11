@@ -148,7 +148,7 @@ WHERE item_rank <= 3;
 2. Install pandas: `pip install pandas`
 3. Run `python/data_cleaning.py` on `data/customer_shopping_behavior1.csv` to create the cleaned file.
 4. Import the cleaned CSV into MySQL as a table named `customer`, then run `sql/analysis_queries.sql`.
-5. Open `powerbi/Customer_Shopping_Behavior_Dashboard.pbxi` in Power BI Desktop.
+5. Open `powerbi/Customer_Shopping_Behavior_Dashboard.pbix` in Power BI Desktop.
 
 ## Skills Demonstrated
 Data exploration · Data cleaning · Handling missing values · Feature engineering · SQL aggregations, subqueries, CASE WHEN, CTEs, window functions · Customer segmentation · KPI design · Dashboard storytelling
