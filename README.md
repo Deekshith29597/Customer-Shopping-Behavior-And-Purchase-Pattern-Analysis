@@ -145,6 +145,6 @@ WHERE item_rank <= 3;
 Data exploration · Data cleaning · Handling missing values · Feature engineering · SQL aggregations, subqueries, CASE WHEN, CTEs, window functions · Customer segmentation · KPI design · Dashboard storytelling
 
 ## Author
-**Bhatni Dikshit** · [LinkedIn](https://www.linkedin.com/in/battini-deekshith-575363320)
+**BATTINI DEEKSHITH** · [LinkedIn](https://www.linkedin.com/in/battini-deekshith-575363320)
 
 If you found this project useful, please star the repository!
