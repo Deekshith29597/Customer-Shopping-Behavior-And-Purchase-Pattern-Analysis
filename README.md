@@ -19,21 +19,21 @@ I took a raw customer file and followed a complete analyst workflow: **explore �
 
 ## Repository Structure
 ```
-customer-purchase-behavior-analysis/
-├── data/
-│   ├── customer_shopping_behavior.csv                # raw data
-│   ├── Customer_Shopping_Behavior_Cleaned.csv        # cleaned data (CSV)
-│   └── Customer_Shopping_Behavior_Cleaned.xlsx       # cleaned data (Excel)
-├── python/
-│   └── data_cleaning.py
-├── sql/
-│   └── analysis_queries.sql
-├── powerbi/
-│   ├── dashboard.jpg
-│   ├── Customer_Shopping_Behavior_Dashboard.pdf
-│   └── dashboard.pbix
-├── report/
-│   └── Customer_Shopping_Behavior_End_to_End_Project.pdf
+customer_purchase_behavior_analysis/
+│
+├── customer_shopping_behavior1.csv
+├── Customer_Shopping_Behavior_Cleaned.csv
+├── Customer_Shopping_Behavior_Cleaned.xlsx
+│
+├── data_cleaning.py
+├── analysis_queries.sql
+│
+├── dashboard.jpg
+├── Customer_Shopping_Behavior_Dashboard.pdf
+├── dashboard.pbix
+│
+├── Customer_Shopping_Behavior_End_to_End_Project.pdf
+│
 └── README.md
 ```
 
