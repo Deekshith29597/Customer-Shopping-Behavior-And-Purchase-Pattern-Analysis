@@ -13,7 +13,7 @@ I took a raw customer file and followed a complete analyst workflow: **explore â
 | Step | Tool | What I did | Output |
 |---|---|---|---|
 | 1 | **Excel** | Explored the raw data and listed problems | To-do list of fixes |
-| 2 | **Python (pandas)** | Cleaned the data, created new columns | `Customer_Shopping_Behavior_Cleaned.csv` |
+| 2 | **Python (pandas)** | Cleaned the data, created new columns | `customer_shopping_behavior1.csv` |
 | 3 | **SQL (MySQL)** | Answered 10 business questions | Insights and KPIs |
 | 4 | **Power BI** | Built an interactive dashboard | `dashboard.pbix` |
 
